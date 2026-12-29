@@ -1,9 +1,9 @@
 # OpenRFP
 
-> **The hosted app is paused (December 2026).** `openrfp.tools` is offline and
-> no new accounts or evaluations can be started there. The code stays available
-> and you can [run your own copy](docs/DEPLOYING.md). Maintainers: see
-> [docs/PAUSED.md](docs/PAUSED.md) to bring it back.
+> **OpenRFP is retired (December 2026).** The hosted service has been shut down
+> and `openrfp.tools` is no longer running. This repository is archived and
+> gets no further updates, including security fixes. The code remains available
+> under the MIT license if you want to [run your own copy](docs/DEPLOYING.md).
 
 **Evaluate RFP responses intelligently. Free, open source, transparent.**
 
@@ -69,6 +69,9 @@ You can audit any score against the quoted evidence, and you can read exactly
 how OpenRFP was told to judge.
 
 ## Your documents
+
+The notes below describe how the app behaves. "The hosted app" no longer
+exists.
 
 - **Formats.** Upload PDF or Word (.docx) files up to 25 MB each. Older `.doc`
   files should be saved as `.docx` or exported to PDF first.
