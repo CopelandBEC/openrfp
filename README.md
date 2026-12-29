@@ -1,5 +1,10 @@
 # OpenRFP
 
+> **The hosted app is paused (December 2026).** `openrfp.tools` is offline and
+> no new accounts or evaluations can be started there. The code stays available
+> and you can [run your own copy](docs/DEPLOYING.md). Maintainers: see
+> [docs/PAUSED.md](docs/PAUSED.md) to bring it back.
+
 **Evaluate RFP responses intelligently. Free, open source, transparent.**
 
 OpenRFP helps facilities and procurement teams get from a stack of vendor
